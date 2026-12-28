@@ -1,0 +1,63 @@
+{
+  "schema": "m3-release-manifest/1",
+  "name": "M3 · Krea2 RAW → MiniMax H3 循环壁纸",
+  "version": "2.0.1",
+  "author": "M3",
+  "release_date": "2026-12-28",
+  "workflow": {
+    "path": "workflows/M3_Krea2_H3循环壁纸_v2.0.1.json",
+    "sha256": "017ddb6dbe156931bb6e50e4c76e93efa02548dbb65cb8c3bc0d3eedfd15ec91",
+    "bytes": 136623,
+    "author_metadata": "extra.author",
+    "runtime_graph_changed_from_v2.0.0": false
+  },
+  "runtime_snapshot_sha256": {
+    "normalized_api_graph": "de5b999c57974935a1d6a0f93e9891dbfe8f2ad16b296838fd240f0f924c042a",
+    "api_node_count": 44
+  },
+  "verified_run": {
+    "date": "2026-12-25",
+    "status": "success",
+    "elapsed_seconds": 8242.399,
+    "krea_png_sha256": "4abf0270841d042b252bf2c4d6291c1088a3e15bd2c74726feee05d91de15213",
+    "h3_mp4_sha256": "3d436d59b88d34ec28e4225eed087d92742105ae56611ef1db6a91e6b5af3194"
+  },
+  "files_excluding_manifest_and_sums": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 1683,
+      "sha256": "af7a59db805712e96a2c77dacdf9869250e766199f3a9d58f3482438e27a381f"
+    },
+    {
+      "path": "CREDITS.md",
+      "bytes": 2827,
+      "sha256": "b05c8dd7e80c2c9f94b28b522ebd27d3dd102224bfaaf3d8930b5f5ae701754d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7820,
+      "sha256": "e6fa43fb5f021cf8a81bea6b7cb4477ff67b7ee7315b87ee732805c536b4b6be"
+    },
+    {
+      "path": "docs/验证报告.md",
+      "bytes": 9735,
+      "sha256": "054bca1b9a671b8c059eb93afb6fc8e0272790051928fea6a93d5addf5c5c525"
+    },
+    {
+      "path": "preview/cover.jpg",
+      "bytes": 661697,
+      "sha256": "9de5b1b5d43aba015b9a5971b50b6b364dda57bfd3a2fbc1f47efd9af192fd5c"
+    },
+    {
+      "path": "preview/demo.mp4",
+      "bytes": 5202838,
+      "sha256": "3d436d59b88d34ec28e4225eed087d92742105ae56611ef1db6a91e6b5af3194"
+    },
+    {
+      "path": "workflows/M3_Krea2_H3循环壁纸_v2.0.1.json",
+      "bytes": 136623,
+      "sha256": "017ddb6dbe156931bb6e50e4c76e93efa02548dbb65cb8c3bc0d3eedfd15ec91"
+    }
+  ],
+  "notice": "No model or LoRA weights are included. Third-party assets remain under their respective owners' terms."
+}
